@@ -2,41 +2,125 @@
 <html lang="pt-br">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recupera logo</title>
-    <link rel="stylesheet" href="./css/main.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site de adoção de gatos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="./css/main.css">
 </head>
 
 <body>
-    <header></header>
-    <main>
+  <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary barra-navegacao">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Adote um Gato</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Preços</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contatos</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
 
-        <section class="container" id="card-container">
-            <div class="card">
-                <h3>Cadeira de rodas</h3>
-                <img src="./assets/img/cadeira.webp" alt="imagem de uma cadeira de rodas com 2 rodas principais e 2 menos para auxilar com 2 apoiadores de pés, ela está na cor preta com detalhe vermelho">
-                <button>Alugue</button>
-            </div>
-            <div class="card">
-                <h3>Muleta</h3>
-                <img src="./assets/img/muleta.webp" alt="muleta da cor parata de aluminio com apoiador preto e borrachas de apoio preto">
-                <button>Alugue</button>
 
-            </div>
-            <div class="card">
-                <h3>Bota</h3>
-                <img src="./assets/img/bota.webp" alt="bota ortopédica da cor preta">
-                <button>Alugue</button>
+    <section class="banner">
+      <img src="assets/img/gato-banner.png" alt="Gato fotogênico do banner">
+      <p class="texto-foco">TEXTO DE GATO</p>
+      <p class="texto-secundario">Leve um amor para casa</p>
+    </section>
 
-            </div>
 
-        </section>
-    </main>
-    <footer>
-        <p>Desenvolvido no IOS por Kleber Santos 💜</p>
+    <section class="banner2">
+      <img src="assets/img/gato-banner.png" alt="Gato fotogênico do banner">
+      <div class="text-box">
+        <p class="texto-foco2">TEXTO <br> DE GATO</p>
+        <p class="texto-secundario2">Leve um amor para casa</p>
+      </div>
+    </section>
+
+    <section class="container" id="card-container">
+
+      <div class="card">
+        <h3>Garfield</h3>
+        <img src="assets/img/garfield.webp" alt="Foto do gato Garfield">
+        <button>Adote esse gato</button>
+      </div>
+
+      <div class="card">
+        <h3>Ubuntu</h3>
+        <img src="assets/img/gato-lingua.png" alt="Foto do gato mostrando a lingua">
+        <button>Adote esse gato</button>
+      </div>
+
+      <div class="card">
+        <h3>Lulu</h3>
+        <img src="assets/img/siames.webp" alt="Foto de um gato siames">
+        <button>Adote esse gato</button>
+      </div>
+
+    </section>
+
+  </main>
+  <footer>
+    <div class="container-footer">
+      <div id="layer1-footer">
+
+      <img src="assets/img/logo.png" alt="" class="logo-footer">
+      
+      <img src="assets/img/logo.png" alt="" class="logo-footer">
+
+      </div>
+      <p class="color">© 2025 Valve Corporation. Todos os direitos reservados. Todas as marcas comerciais são propriedade dos respetivos proprietários nos E.U.A. e outros países.</p>
+      <p class="color">IVA incluído em todos os preços onde aplicável.   <a href="">Política de privacidade</a>   |   <a href="">Termos legais  </a> |   <a href="">Acessibilidade</a>   |  <a href="">Acordo de Subscrição Steam </a>   |   <a href="">Reembolsos</a>   |   <a href="">Cookies</a>
+      </p>
+
+      <footer class="steam-footer">
+        <hr class="footer-divider">
+    
+        <div class="footer-links">
+            <a href="#">Acerca da Valve</a>
+            <span>|</span>
+            <a href="#">Carreiras</a>
+            <span>|</span>
+            <a href="#">Steamworks</a>
+            <span>|</span>
+            <a href="#">Distribuição no Steam</a>
+            <span>|</span>
+            <a href="#">Apoio</a>
+            <span>|</span>
+            <a href="#">Cartões-Presente</a>
+    
+            <span>|</span>
+    
+            <a href="#" class="social"><img src="https://store.fastly.steamstatic.com/public/images/ico/ico_facebook.png" alt="Facebook Steam"></a>
+            <a href="#" class="social"><img src="https://store.fastly.steamstatic.com/public/images/ico/ico_twitter.png" alt="X Steam"></a>
+            <a href="#" class="social"><img src="https://store.fastly.steamstatic.com/public/images/ico/ico_bsky.png" alt=""></a>
+        </div>
     </footer>
+    
+      <div>
 
+
+
+      </div>
+    </div>
+    <p>Desenvolvido por kleber 💜</p>
+  </footer>
 </body>
 
 </html>
